@@ -1,6 +1,4 @@
-<!-- atvd 4: colocar cadastro, prefencias, as tabelas etc no ecommerce -->
-
-
+<!-- atvd 4: colocar cadastro, prefencias, as tabelas etc no ecommerce ... Codificação Para Front-end 08 -->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -26,7 +24,7 @@
     <main>
 
 <section id="produtos">
-    
+
             <section id="categoria">
                 <h3>Categorias</h3>
                 <ul>
@@ -122,7 +120,7 @@
 
 
                 <fieldset>
-                    <legend> Preferencias</legend>
+                <legend> Preferencias</legend>
 
                     <label for="categoria">Categoria de interesse:</label>
 
@@ -133,20 +131,23 @@
                         <option value="acessorios">Acessórios</option>
                     </select>
 
-                    <p>Preferencias</p>
+                <p>Preferencias</p>
                     <input type="checkbox" name="pref" id="promo" value="promo">
                     <label for="promo">Receber promoçoes</label>
 
                     <input type="checkbox" name="pref" id="novidades" value="novidades">
                     <label for="novidades">Receber novidades</label>
 
-                    <p>Tipo de cliente:</p>
+                <p>Tipo de cliente:</p>
                     <input type="radio" id="pf" name="tipo" value="pf" required>
                     <label for="pf">Pessoa Física</label>
 
                     <input type="radio" id="pj" name="tipo" value="pj">
-                    <label for="pj">Pessoaa jurídica</label>
+                    <label for="pj">Pessoa jurídica</label>
                 </fieldset>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Digite sua mensagem"></textarea>
 
                 <button type="submit">Enviar</button>
             </form>
