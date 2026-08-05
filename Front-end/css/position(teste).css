@@ -1,0 +1,51 @@
+/* Resete */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(189, 127, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 2500px;
+}
+
+main{
+    position: relative;
+    width: 1000px;
+    height: 2500px;
+    margin: 30px;
+    background-color: rgb(223, 190, 255);
+}
+
+#bloco1 #bloco2{
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: aliceblue;
+}
+
+img{
+    width: 200px;
+}
+
+#img1{
+    position: static;
+    top: 100px;
+    left: 100px;
+}
+
+#img2{
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+#bloco2{
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+

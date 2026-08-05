@@ -1,0 +1,100 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body{
+    background-color: #e8cdff;
+    font-family: Arial, sans-serif;
+    color: #460064;
+    padding: 20;
+}
+
+
+/* Cabeçalho */
+.header{
+    background-color: rgb(52, 0, 104);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+    
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Banner */
+.banner{
+    background-color: rgb(251, 243, 255);
+    padding: 20px;
+    margin: 15px;
+    border: 8px;
+}
+
+/* seção de produtos */
+.product{
+    margin: 20px;
+    
+}
+
+
+/* cards de produto*/
+.product-card{
+    background-color: rgb(251, 240, 255);
+    border: 1px #c5afc0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+/* Titulos */
+h2{
+    margin-bottom: 10px;
+}
+
+/* rodape */
+.footer{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* mexe no tam da imagem*/
+.product-card{
+    width: 200;
+    height: 200;
+    object-fit: contain;
+    align-items: center;
+}
+
+/* mexe no home, produto, header */
+nav ul li{
+    display: inline-block;
+    margin-right: 25px;
+}
+
+.product-card{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+
+}
+
+@media (min-width: 768px){
+    .product-card{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(min-width: 1024px){
+    .product-card{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+}
