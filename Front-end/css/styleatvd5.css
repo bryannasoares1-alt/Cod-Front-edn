@@ -1,0 +1,386 @@
+/* VARIÁVEIS DE CORES E MEDIDAS */
+:root {
+  --primary-color: #9333ea;
+  --secondary-color: #2a2a32;
+  --dark-color: #121214;
+  --text-color: #fff;
+  --bg-color: hsl(275, 21%, 57%);
+  --accent-color: #c084fc;
+  --border-color: #323238;
+
+  --spacing: 15px;
+  --radius: 8px;
+}
+
+/*  RESET E BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* HEADER FIXO (ESTRUTURA CÓDIGO 2)*/
+.header {
+  background-color: hsl(0, 0%, 100%);
+  padding: 15px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  text-align: center;
+}
+
+.header h1 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+/* Menu de Navegação */
+.nav-menu ul,
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.nav-menu a,
+nav a {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover,
+nav a:hover {
+  text-decoration: underline;
+  opacity: 0.7;
+}
+
+/* Espaço para compensar o Header Fixo */
+main {
+  margin-top: 100px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* BANNER */
+.banner {
+  text-align: center;
+  background-color: var(--secondary-color);
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: var(--radius);
+  animation: fadeIn 1s ease-in;
+}
+
+/*  SEÇÕES GERAIS E TÍTULOS */
+section {
+  background-color: #333;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+}
+
+h2 {
+  color: var(--accent-color);
+  margin-bottom: 15px;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 5px;
+}
+
+/* PRODUTOS COM GRID (MOBILE-FIRST)  */
+.products,
+#produtos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing);
+}
+
+#produtos h2 {
+  grid-column: 1 / -1;
+}
+
+/* Card do Produto */
+.product-card {
+  background-color: var(--secondary-color);
+  padding: var(--spacing);
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  text-align: center;
+  transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.product-image {
+  width: 100%;
+  max-width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.novo {
+  border: 1px solid #bbb;
+  background-color: var(--primary-color);
+  color: #fff;
+  border-radius: 5px;
+  padding: 2px 6px;
+  display: inline-block;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* MÍDIAS E VÍDEO (ESTRUTURA CÓDIGO 2) */
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.promo-video,
+.location {
+  text-align: center;
+  background-color: var(--secondary-color);
+  padding: 20px;
+  border-radius: var(--radius);
+}
+
+video,
+iframe {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 6px;
+  border: none;
+  margin-top: 10px;
+}
+
+/* FORMULÁRIO (ESTRUTURA CÓDIGO 2) */
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+fieldset {
+  border: 1px solid var(--border-color);
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+legend {
+  color: var(--accent-color);
+  padding: 0 5px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  background-color: var(--dark-color);
+  border: 1px solid var(--border-color);
+  color: #fff;
+  border-radius: 4px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+button[type="submit"],
+.contact button {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover,
+.contact button:hover {
+  background-color: #ffffff;
+}
+
+/* RESPONSIVIDADE (BREAKPOINTS DO CÓDIGO 2) */
+@media (min-width: 768px) {
+  .products,
+  #produtos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-content {
+    flex-direction: row;
+  }
+
+  .promo-video,
+  .location {
+    flex: 1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .products,
+  #produtos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+/* RODAPÉ */
+.footer,
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+ /* contato, sobre, maps, video */
+
+.about{
+    padding: 20px;
+    margin: 10px;
+}
+
+.about-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.promo-video, .location {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 10px rgba(105, 102, 102, 0);
+    text-align: center;
+}
+
+.promo-video h2, .location h3{
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.promo-video video, .location iframe{
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 10x;
+    border-radius: var(--radius);
+}
+
+.about-title{
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.about-text{
+    text-align: center;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+@media (min-width: 768px){
+    .about-content{
+        flex-direction: row;
+    }
+    .promo-video, .location{
+    flex: 1;
+    }
+}
+
+.contact{
+    padding: 20px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact form{
+    background-color: #000000;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.contact form {
+    max-width: 400px;
+}
+
+.contact h2{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contact input{
+    padding: 10px;
+    border-radius: var(--radius);
+    border: 1px #fff;
+}
+
+.contact button{
+    background-color: var(--primary-color);
+    color: #000000;
+    padding: 10px;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: 0.3s;
+}

@@ -1,0 +1,314 @@
+<!-- atvd 5:-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha loja ONLINE</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- cabeçalho -->
+    <header class="header" id="home"> <!-- header é o cabeçalho -->
+        <h1>Minha Loja Online</h1> <!-- nav é navegação -->
+        
+        <section>
+
+        </section>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+
+<!-- banner -->
+        <section class="banner" aria-label="Destaque principal">
+            <h2>Promoções Imperdíveis</h2>
+            <p>Os melhores produtos com os melhores preços.</p>
+        </section>
+
+<!-- produtos com imagens-->
+        <section id="produtos">
+            <h2>Produtos</h2>
+
+            <article class="product-card">
+                <h3>Smartphone</h3>
+                <img src="img - atvd5/telefone apple.jpg" alt="telefone moderno apple"  class="product-image">
+                <p>Smartphone com alta tecnologia.</p>
+            </article>
+
+            <article class="product-card">
+                <h3>Camiseta</h3>
+                <img src="img - atvd5/camisa branca M.jpg" alt="Camisa casual confortável" class="product-image">
+                <p>Camiseta de algodão premium.</p>
+            </article>
+        
+
+           <article class="product-card">
+                <h3>Mouse</h3>
+                <img src="img - atvd5/mouse preto.jpg" alt="Mouse preto, boa durabilidade"  class="product-image">
+                <p>Mouse muito bom.</p>
+            </article>
+
+            <article class="product-card">
+                <h3>Projetor</h3>
+                <img src="img - atvd5/projetor tv.jpg" alt="Projetor de alta qualidade"  class="product-image">
+                <p>Projetor belo.</p>
+            </article>
+
+
+<!-- sobre -->
+            <section id="sobre" class="about"></section>
+
+<!-- video promocional -->
+            <section class="promo-video">
+                <h2>Conheça nossa loja</h2>
+
+                <video controls width="300">
+                    <source src="video - atvd5/video.mp4Vídeo.url" type="video/mp4">
+                    Seu navegador não suporta vídeo.
+                </video>
+            </section>
+
+<!-- integração com iframe -->
+            <section class="location">
+                <h2>Nossa Localização</h2>
+
+                <iframe src="https://www.youtube.com/embed/slATIAtyyGo?si=uGjCy2v3OB-yhHqL" width="300" height="200" title="Vídeo externo">
+                </iframe>
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3066.5460677318088!2d-43.20045855152884!3d-22.910168022339775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997f0c4e687185%3A0x973c7a140b9b61fa!2sEdif%C3%ADcio%20Eco%20Sapuca%C3%AD!5e0!3m2!1spt-BR!2sbr!4v1785180491994!5m2!1spt-BR!2sbr" 
+                width="300" height="200" style="border: 0;" 
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" 
+                tittle="maps"> 
+                </iframe>
+            </section>
+            <h2>Sobre a Loja</h2>
+            <p>Somos uma loja dedicada a oferecer produtos de qualidade com os melhores preços.</p>
+        </section>
+
+
+<!-- Formulario-->
+            <section id="contato" class="contact">
+                <h2>Cadastro / Contato</h2>
+                <form aria-label="Formulário de contato">
+                    <fieldset>
+                        <legend>Dados de Usuário</legend>
+<!-- nome-->
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+<!-- email -->
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="exemplo@gmail.com">
+<!-- senha-->
+                        <label for="senha">Senha:</label>
+                        <input type="password" id="senha" name="senha" required minlength="6">
+<!-- idade-->
+                        <label for="idade">Idade:</label>
+                        <input type="number" id="idade" name="idade" min="18" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Preferencias</legend>
+<!-- select-->
+                        <label for="categoria">Categoria de interesse:</label>
+                        <select id="categoria" name="categoria">
+                            <option value="eletronicos">Eletronicos</option>
+                            <option value="roupas">Roupas</option>
+                            <option value="acessorios">Acessorios</option>
+                        </select>
+
+<p>Tipo de cliente:</p>
+<label>
+  <input type="radio" name="tipo" value="pf" required> Pessoa Física
+</label>
+
+<label>
+  <input type="radio" name="tipo" value="pj"> Pessoa Jurídica
+</label>
+
+<!-- Checkbox -->
+<p>Preferências:</p>
+<label>
+  <input type="checkbox" name="promo"> Receber promoções
+</label>
+<label>
+  <input type="checkbox" name="novidades"> Receber novidades
+</label>
+</fieldset>
+
+<!-- Mensagem -->
+<label for="mensagem">Mensagem:</label>
+<textarea id="mensagem" name="mensagem" rows="4" placeholder="Digite sua mensagem"></textarea>
+
+<!-- Botão -->
+<button type="submit">Enviar</button>
+
+</form>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2026 Minha Loja Online</p>
+</footer>
+    
+</body>
+</html>
+
+.........
+
+
+
+
+
+
+
+
+
+
+
+VERSAO MAIS RECENTE COM ELEMENTOS FECHADOS EM COMENTARIOS
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha loja teste</title>
+    <link rel="stylesheet" href="./css/styleatvd5.css">
+</head>
+<body>
+
+    <!-- cabeçalho -->
+    <header class="header">
+        <h1>Minha Loja Online de Tecnologia</h1>
+        
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <!-- banner -->
+        <section class="banner" aria-label="Destaque principal">
+            <h2>Promoções Imperdíveis</h2>
+            <p>Os melhores produtos com os melhores preços.</p>
+        </section>
+
+        <!-- produtos com imagens-->
+        <section id="produtos" class="products">
+            <h2>Produtos</h2>
+
+            <article class="product-card">
+                <h3>Smartphone</h3>
+                <img src="img - atvd5/telefone apple.jpg" alt="telefone moderno apple" class="product-image">
+                <p>Smartphone com alta tecnologia.</p>
+                <button class="btn">Comprar</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Camiseta</h3>
+                <img src="img - atvd5/camisa branca M.jpg" alt="Camisa casual confortável" class="product-image">
+                <p>Camiseta de algodão premium.</p>
+                <button class="btn">Comprar</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Mouse</h3>
+                <img src="img - atvd5/mouse preto.jpg" alt="Mouse preto, boa durabilidade" class="product-image">
+                <p>Smartphone com alta tecnologia.</p>
+                <button class="btn">Comprar</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Projetor</h3>
+                <img src="img - atvd5/projetor tv.jpg" alt="Projetor de alta qualidade" class="product-image">
+                <p>Smartphone com alta tecnologia.</p>
+                <button class="btn">Comprar</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Fone de ouvido</h3>
+                <img src="img - atvd5/fone profissional.jpg" alt="Fone preto muito legal" class="product-image">
+                <p>Smartphone com alta tecnologia.</p>
+                <button class="btn">Comprar</button>
+            </article>
+        </section>
+
+        <!-- sobre -->
+        <section id="sobre" class="about">
+            <div class="about-content">
+                <!-- video promocional -->
+                <section class="promo-video">
+                    <h2>Conheça nossa loja</h2>
+                    <video controls width="300">
+                        <source src="video - atvd5/video.mp4" type="video/mp4">
+                        Seu navegador não suporta o vídeo.
+                    </video>
+                </section>
+
+                <!-- integração com iframe -->
+                <section class="location">
+                    <h2>Nossa Localização</h2>
+                    <iframe src="https://www.youtube.com/embed/slATIAtyyGo?si=uGjCy2v3OB-yhHqL" width="300" height="200" title="Vídeo externo">
+                    </iframe>
+
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3066.5460677318088!2d-43.20045855152884!3d-22.910168022339775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997f0c4e687185%3A0x973c7a140b9b61fa!2sEdif%C3%ADcio%20Eco%20Sapuca%C3%AD!5e0!3m2!1spt-BR!2sbr!4v1785180491994!5m2!1spt-BR!2sbr" 
+                    width="300" 
+                    height="200" 
+                    style="border: 0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade" 
+                    title="Mapa da localização"> 
+                    </iframe>
+                </section>
+            </div>
+            
+            <h2 class="about-title">Sobre a Loja</h2>
+            <p class="about-text">Somos uma loja dedicada a oferecer produtos de qualidade com os melhores preços.</p>
+        </section>
+     
+        <!-- Formulario / contato -->
+        <section id="contato" class="contact">
+            <h2>Contato</h2>
+
+            <form aria-label="Formulário de contato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="exemplo@gmail.com">
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Minha Loja Online</p>
+    </footer>
+
+</body>
+</html>
